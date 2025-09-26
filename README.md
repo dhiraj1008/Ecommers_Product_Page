@@ -15,26 +15,7 @@ The project is built entirely on modern front-end technologies:
 | **Bootstrap 5.3** | Provides a responsive grid system, ready-to-use components (Navbar, Cards, Forms), and utility classes for fast development. |
 | **jQuery 3.7.1** | Used for DOM manipulation, dynamic event handling (like the product image gallery functionality), and button interactivity. |
 
----
-
-## 📁 Project Structure
-
-The files are organized into a clear and maintainable structure:
-ecommerce_site/
-├── css/
-│   └── style.css       # Custom, Amazon-style CSS rules
-├── js/
-│   └── script.js       # jQuery/JavaScript for interactive features
-├── img/
-│   ├── product1.jpg    # Placeholder images for products (must be present)
-│   ├── product2.jpg
-│   └── product3.jpg
-├── homepage.html       # Landing page showing 3 product cards
-├── product-detail.html # Single product view with details and gallery
-├── contact.html        # Contact Us page with a submission form
-└── README.md           # This file
-
----
+--
 
 ## 🚀 How to Run the Project
 
